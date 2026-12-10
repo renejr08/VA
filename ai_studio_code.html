@@ -1,0 +1,1092 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rene Jr V Dela Rama — Virtual Assistant Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Rene Jr V Dela Rama: Virtual Assistant, AI Video & Content Editor, and IT Hardware/Software Technician based in Norzagaray, Bulacan, Philippines."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['"Bricolage Grotesque"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      html,
+      body {
+        scroll-behavior: smooth;
+        font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+        background-color: #070709;
+        color: #f4f4f5;
+        letter-spacing: 0.005em;
+        color-scheme: dark;
+      }
+      h1, h2, h3, h4 {
+        font-family: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+      }
+      @keyframes marquee-scroll {
+        0% { transform: translateX(0%); }
+        100% { transform: translateX(-50%); }
+      }
+      .animate-marquee {
+        display: flex;
+        width: max-content;
+        animation: marquee-scroll 34s linear infinite;
+      }
+      .animate-marquee:hover {
+        animation-play-state: paused;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        .animate-marquee { animation: none; }
+      }
+    </style>
+  </head>
+  <body class="min-h-screen bg-[#070709] text-zinc-100 antialiased">
+    <!-- Top Header -->
+    <header class="sticky top-0 z-40 bg-[#070709]/90 backdrop-blur-md border-b border-zinc-800">
+      <div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between gap-8">
+        <a
+          href="#top"
+          class="text-lg font-bold tracking-tight text-zinc-50 whitespace-nowrap shrink-0 font-display"
+        >
+          Rene Dela Rama
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-400">
+          <a href="#about" class="hover:text-zinc-50 transition-colors whitespace-nowrap shrink-0 py-1 border-b border-transparent hover:border-zinc-200">About</a>
+          <a href="#experience" class="hover:text-zinc-50 transition-colors whitespace-nowrap shrink-0 py-1 border-b border-transparent hover:border-zinc-200">Experience</a>
+          <a href="#tools" class="hover:text-zinc-50 transition-colors whitespace-nowrap shrink-0 py-1 border-b border-transparent hover:border-zinc-200">Tools</a>
+          <a href="#showcase" class="hover:text-zinc-50 transition-colors whitespace-nowrap shrink-0 py-1 border-b border-transparent hover:border-zinc-200">Showcase</a>
+          <a href="#contact" class="hover:text-zinc-50 transition-colors whitespace-nowrap shrink-0 py-1 border-b border-transparent hover:border-zinc-200">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <a
+            href="#contact"
+            class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-xs font-semibold text-white bg-blue-600 rounded-lg hover:bg-blue-500 transition-colors whitespace-nowrap shrink-0 min-h-[40px]"
+          >
+            Hire Me
+          </a>
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+            class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border border-zinc-800 bg-[#111114] text-zinc-100 hover:bg-zinc-800 transition-colors"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="hidden md:hidden border-t border-zinc-800 bg-[#111114] px-6 py-4 flex-col gap-1">
+        <a href="#about" class="mobile-nav-link py-2.5 text-sm font-medium text-zinc-300 hover:text-white border-b border-zinc-800">About</a>
+        <a href="#experience" class="mobile-nav-link py-2.5 text-sm font-medium text-zinc-300 hover:text-white border-b border-zinc-800">Experience</a>
+        <a href="#tools" class="mobile-nav-link py-2.5 text-sm font-medium text-zinc-300 hover:text-white border-b border-zinc-800">Tools</a>
+        <a href="#showcase" class="mobile-nav-link py-2.5 text-sm font-medium text-zinc-300 hover:text-white border-b border-zinc-800">Showcase</a>
+        <a href="#contact" class="mobile-nav-link py-2.5 text-sm font-medium text-zinc-300 hover:text-white">Contact</a>
+        <a href="#contact" class="mobile-nav-link mt-2 inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg hover:bg-blue-500 transition-colors">Hire Me</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- 1. Hero & Profile Photo Card -->
+      <section class="max-w-[1200px] mx-auto px-6 pt-12 pb-10 lg:pt-16 lg:pb-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+          <div class="lg:col-span-7 flex flex-col justify-between py-2">
+            <div class="space-y-6">
+              <p class="text-xs font-medium tracking-wide text-zinc-400">
+                Virtual Assistant · AI Video Editor · IT Technician
+              </p>
+
+              <h1 class="text-[clamp(2.25rem,4vw,3.65rem)] font-bold tracking-tight leading-[1.06] text-zinc-50 max-w-2xl" style="text-wrap: balance;">
+                Dependable operations, AI reels, and technical support.
+              </h1>
+
+              <p class="text-base sm:text-lg text-zinc-300 leading-relaxed max-w-[60ch]">
+                I'm <strong class="font-semibold text-white">Rene Jr V Dela Rama</strong>, a 26-year-old Virtual Assistant and multi-skilled specialist from Norzagaray, Bulacan, PH. I combine retail shift leadership and hardware troubleshooting with AI-assisted video editing and social page management.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a
+                  href="#contact"
+                  class="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold text-white bg-blue-600 rounded-lg hover:bg-blue-500 transition-colors whitespace-nowrap shrink-0"
+                >
+                  Contact Rene
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a
+                  href="#showcase"
+                  class="inline-flex items-center gap-2 px-5 py-3 text-sm font-medium text-zinc-200 bg-[#111114] border border-zinc-800 rounded-lg hover:bg-zinc-900 hover:border-zinc-700 transition-colors whitespace-nowrap shrink-0"
+                >
+                  View Portfolio Proof
+                </a>
+              </div>
+            </div>
+
+            <div class="mt-10 pt-6 border-t border-zinc-800 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-zinc-400">
+              <span>Norzagaray, Bulacan 3013</span>
+              <span aria-hidden="true">·</span>
+              <span class="font-mono tabular-nums text-zinc-300">09940257890</span>
+              <span aria-hidden="true">·</span>
+              <span>delaramarene224@gmail.com</span>
+            </div>
+          </div>
+
+          <!-- Profile Card -->
+          <div class="lg:col-span-5 flex">
+            <div class="w-full bg-[#111114] border border-zinc-800 rounded-2xl p-6 flex flex-col justify-between gap-6">
+              <div class="flex items-start justify-between gap-4">
+                <div>
+                  <p class="text-xs font-medium text-zinc-400">Profile Portrait</p>
+                  <h2 class="text-lg font-semibold text-zinc-50 mt-0.5">Rene Jr V Dela Rama</h2>
+                  <p class="text-xs text-zinc-400 mt-0.5">FB: Rene Versoza Delarama II</p>
+                </div>
+                <button
+                  type="button"
+                  data-open-photo-modal
+                  class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-blue-300 bg-blue-950/60 border border-blue-800/80 rounded-lg hover:bg-blue-900/60 transition-colors whitespace-nowrap shrink-0 min-h-[40px]"
+                >
+                  <span id="photo-btn-label">Add / Edit Photo</span>
+                </button>
+              </div>
+
+              <div class="relative aspect-square w-full max-h-[300px] mx-auto rounded-xl overflow-hidden bg-zinc-900 border border-zinc-800">
+                <img
+                  id="hero-profile-img"
+                  alt="Rene Jr V Dela Rama profile portrait"
+                  class="w-full h-full object-cover hidden"
+                />
+                <div id="hero-profile-placeholder" class="w-full h-full flex flex-col items-center justify-center text-zinc-500 gap-2">
+                  <svg class="w-12 h-12" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.5-1.632z" />
+                  </svg>
+                  <span class="text-xs font-medium text-zinc-400">Click Add / Edit Photo to upload</span>
+                </div>
+
+                <button
+                  type="button"
+                  data-open-photo-modal
+                  class="absolute inset-x-3 bottom-3 py-2.5 px-3 rounded-lg bg-zinc-950/85 border border-zinc-700/80 text-zinc-100 text-xs font-medium backdrop-blur-sm hover:bg-zinc-900 transition-colors flex items-center justify-center gap-2"
+                >
+                  Upload or Adjust Profile Picture
+                </button>
+              </div>
+
+              <div class="grid grid-cols-2 gap-4 pt-4 border-t border-zinc-800 text-xs">
+                <div>
+                  <span class="block text-zinc-400">Birthdate &amp; Age</span>
+                  <span class="font-medium text-zinc-100 mt-0.5 block font-mono tabular-nums">Jul 20, 2000 · 26 yrs</span>
+                </div>
+                <div>
+                  <span class="block text-zinc-400">Sport &amp; Civil Status</span>
+                  <span class="font-medium text-zinc-100 mt-0.5 block">Basketball · Married</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Column Metrics Strip -->
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-zinc-800 rounded-2xl bg-[#111114] divide-y sm:divide-y-0 sm:divide-x divide-zinc-800 overflow-hidden">
+          <div class="p-6">
+            <p class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-50 font-mono tabular-nums font-display">4 Roles</p>
+            <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Operations, Retail &amp; IT Repair Track Record</p>
+          </div>
+          <div class="p-6">
+            <p class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-50 font-mono tabular-nums font-display">6.5K+</p>
+            <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Followers Grown on Drama ngani Page</p>
+          </div>
+          <div class="p-6">
+            <p class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-50 font-mono tabular-nums font-display">6 Tools</p>
+            <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">AI Video, Design &amp; Assistant Workflow Stack</p>
+          </div>
+          <div class="p-6">
+            <p class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-50 font-mono tabular-nums font-display">884+</p>
+            <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Followers on Mizrach Tech Repair Page</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Marquee Ribbon -->
+      <div class="border-y border-zinc-800 bg-[#0C0C0F] py-3.5 overflow-hidden select-none" aria-hidden="true">
+        <div class="animate-marquee text-xs font-medium tracking-wide text-zinc-400">
+          <span class="inline-flex items-center gap-6 px-3"><span>Virtual Assistance</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Short-Form Video Editing</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>AI Content Production</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Meta Page Management</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Hardware &amp; OS Diagnostics</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Shift &amp; Operations Coordination</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Norzagaray, Bulacan</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Virtual Assistance</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Short-Form Video Editing</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>AI Content Production</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Meta Page Management</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Hardware &amp; OS Diagnostics</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Shift &amp; Operations Coordination</span><span class="text-zinc-600">·</span></span>
+          <span class="inline-flex items-center gap-6 px-3"><span>Norzagaray, Bulacan</span><span class="text-zinc-600">·</span></span>
+        </div>
+      </div>
+
+      <!-- 2. About Me -->
+      <section id="about" class="max-w-[1200px] mx-auto px-6 py-16 lg:py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-5 space-y-4">
+            <p class="text-xs font-medium text-blue-400">01. About Me</p>
+            <h2 class="text-3xl font-bold tracking-tight text-zinc-50" style="text-wrap: balance;">
+              Grounded in discipline, hands-on problem solving, and creative execution.
+            </h2>
+            <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+              From coordinating operations at Monde Philippines and leading store shifts at Alfamart to repairing laptops and smartphones at Reboot PC Trading and Mizrach, I bring calm reliability to every remote team I support.
+            </p>
+
+            <div class="pt-4 mt-4 border-t border-zinc-800 flex items-center gap-4">
+              <div class="w-14 h-14 rounded-xl bg-[#111114] border border-zinc-800 text-blue-400 flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg viewBox="0 0 48 48" class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="24" cy="24" r="18" />
+                  <path d="M6 24h36" />
+                  <path d="M24 6v36" />
+                  <path d="M11.5 11.5c6 5 6 20 0 25" />
+                  <path d="M36.5 11.5c-6 5-6 20 0 25" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-zinc-50">Sport: Basketball</p>
+                <p class="text-xs text-zinc-400 mt-0.5 leading-relaxed">
+                  Team communication, fast court awareness, and consistent stamina off-screen.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-[#111114] border border-zinc-800 rounded-2xl overflow-hidden">
+            <div class="px-6 py-4 border-b border-zinc-800 flex items-center justify-between">
+              <h3 class="text-base font-semibold text-zinc-50">Personal Information</h3>
+              <button type="button" data-open-photo-modal class="text-xs font-medium text-blue-400 hover:text-blue-300 transition-colors">
+                Update Profile Photo
+              </button>
+            </div>
+            <dl class="divide-y divide-zinc-800 text-sm">
+              <div class="px-6 py-4 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                <dt class="text-zinc-400 font-medium">Full Name</dt>
+                <dd class="sm:col-span-2 text-zinc-100 font-medium">Rene Jr V Dela Rama</dd>
+              </div>
+              <div class="px-6 py-4 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                <dt class="text-zinc-400 font-medium">Email Address</dt>
+                <dd class="sm:col-span-2 text-zinc-100 font-mono text-[13px] break-all">delaramarene224@gmail.com</dd>
+              </div>
+              <div class="px-6 py-4 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                <dt class="text-zinc-400 font-medium">Mobile Number</dt>
+                <dd class="sm:col-span-2 text-zinc-100 font-mono tabular-nums text-[13px]">09940257890</dd>
+              </div>
+              <div class="px-6 py-4 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                <dt class="text-zinc-400 font-medium">Age &amp; Birthdate</dt>
+                <dd class="sm:col-span-2 text-zinc-100 font-mono tabular-nums text-[13px]">26 years old · July 20, 2000</dd>
+              </div>
+              <div class="px-6 py-4 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                <dt class="text-zinc-400 font-medium">Civil Status</dt>
+                <dd class="sm:col-span-2 text-zinc-100">Married</dd>
+              </div>
+              <div class="px-6 py-4 grid grid-cols-1 sm:grid-cols-3 gap-1 sm:gap-4">
+                <dt class="text-zinc-400 font-medium">Home Address</dt>
+                <dd class="sm:col-span-2 text-zinc-100 leading-relaxed">
+                  Blk 30 Lot 4 Katuparan, Norzagaray, Bulacan, Philippines 3013
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Work Experience -->
+      <section id="experience" class="border-t border-zinc-800 bg-[#0C0C0F] py-16 lg:py-20">
+        <div class="max-w-[1200px] mx-auto px-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-10 border-b border-zinc-800">
+            <div>
+              <p class="text-xs font-medium text-blue-400">02. Work Experience</p>
+              <h2 class="text-3xl font-bold tracking-tight text-zinc-50 mt-2">
+                Operations, Supervision &amp; Technical Repair
+              </h2>
+            </div>
+            <p class="text-sm text-zinc-400 max-w-md">
+              Practical leadership and technical troubleshooting experience ready for remote Virtual Assistant, admin, and content roles.
+            </p>
+          </div>
+
+          <div class="divide-y divide-zinc-800">
+            <article class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <div class="lg:col-span-4 space-y-1">
+                <span class="text-xs font-mono tabular-nums text-zinc-500">01</span>
+                <h3 class="text-xl font-bold text-zinc-50">Monde Philippines</h3>
+                <p class="text-sm font-medium text-blue-400">
+                  Coordinator <span class="text-zinc-600">·</span>
+                  <span class="text-zinc-400 font-normal">Operations &amp; Logistics Coordination</span>
+                </p>
+              </div>
+              <div class="lg:col-span-8 space-y-4">
+                <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                  Coordinated daily operational schedules, inventory tracking, and cross-team communication to keep distribution workflows accurate and on time.
+                </p>
+                <ul class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-1">
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Managed daily coordination logs, dispatch schedules, and compliance checklists</li>
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Served as primary point of contact between floor staff and operations leads</li>
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Maintained organized reporting and rapid issue escalation under tight deadlines</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <div class="lg:col-span-4 space-y-1">
+                <span class="text-xs font-mono tabular-nums text-zinc-500">02</span>
+                <h3 class="text-xl font-bold text-zinc-50">Alfamart Store PH</h3>
+                <p class="text-sm font-medium text-blue-400">
+                  Shift Supervisor <span class="text-zinc-600">·</span>
+                  <span class="text-zinc-400 font-normal">Retail Leadership &amp; Store Operations</span>
+                </p>
+              </div>
+              <div class="lg:col-span-8 space-y-4">
+                <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                  Led shift teams across store floor operations, cash handling reconciliation, stock replenishment, and customer service resolution.
+                </p>
+                <ul class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-1">
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Supervised daily shift schedules, task delegation, and merchandising standards</li>
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Handled POS balancing, end-of-shift inventory audits, and supplier receiving</li>
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Resolved escalated customer inquiries with calm, solution-first communication</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <div class="lg:col-span-4 space-y-1">
+                <span class="text-xs font-mono tabular-nums text-zinc-500">03</span>
+                <h3 class="text-xl font-bold text-zinc-50">Reboot PC Trading</h3>
+                <p class="text-sm font-medium text-blue-400">
+                  Laptop Technician <span class="text-zinc-600">·</span>
+                  <span class="text-zinc-400 font-normal">Hardware Diagnostics &amp; System Deployment</span>
+                </p>
+              </div>
+              <div class="lg:col-span-8 space-y-4">
+                <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                  Diagnosed, refurbished, and tested commercial and consumer laptops for peak performance prior to customer delivery.
+                </p>
+                <ul class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-1">
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Performed full hardware diagnostics, SSD/RAM upgrades, and thermal servicing</li>
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Executed clean Windows OS installations, driver provisioning, and stress testing</li>
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Documented unit health reports and troubleshooting steps for inventory readiness</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <div class="lg:col-span-4 space-y-1">
+                <span class="text-xs font-mono tabular-nums text-zinc-500">04</span>
+                <h3 class="text-xl font-bold text-zinc-50">Mizrach Computer &amp; Cellphone Repair</h3>
+                <p class="text-sm font-medium text-blue-400">
+                  Technician &amp; Page Manager <span class="text-zinc-600">·</span>
+                  <span class="text-zinc-400 font-normal">Device Repair &amp; Social Media Operations</span>
+                </p>
+              </div>
+              <div class="lg:col-span-8 space-y-4">
+                <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+                  Delivered hands-on smartphone and computer repairs while managing the Mizrach Facebook business page, graphics, and client booking inquiries.
+                </p>
+                <ul class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-1">
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Completed screen/battery replacements, reformatting, OS recovery, and data backup</li>
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Handled customer messaging, service quoting, and after-repair support online</li>
+                  <li class="text-xs text-zinc-400 leading-relaxed pt-3 border-t border-zinc-800">Designed promotional service banners and grew the repair page to 884+ followers</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. AI & Creative Tools -->
+      <section id="tools" class="border-t border-zinc-800 bg-[#070709] py-16 lg:py-20">
+        <div class="max-w-[1200px] mx-auto px-6">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+              <p class="text-xs font-medium text-blue-400">03. AI &amp; Creative Stack</p>
+              <h2 class="text-3xl font-bold tracking-tight text-zinc-50 mt-2">Tools Used Daily</h2>
+            </div>
+            <p class="text-sm text-zinc-400 max-w-md">
+              Modern video editing, AI generation, graphic design, and assistant productivity tools used across client and creator workflows.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-[#111114] border border-zinc-800 rounded-2xl p-6 flex flex-col justify-between gap-5">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-xl overflow-hidden border border-zinc-700/80 bg-zinc-900 shrink-0">
+                  <img src="assets/aistudio/capcut_b8077172.PNG" alt="CapCut logo" class="w-full h-full object-cover" />
+                </div>
+                <div class="min-w-0">
+                  <h3 class="text-base font-bold text-zinc-50 truncate">CapCut</h3>
+                  <p class="text-xs text-zinc-400 mt-0.5 truncate">Short-Form Video Editing</p>
+                </div>
+              </div>
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                Fast-paced Reels and TikTok cuts, auto-captions, hook pacing, sound design, and mobile-first retention formatting.
+              </p>
+            </div>
+
+            <div class="bg-[#111114] border border-zinc-800 rounded-2xl p-6 flex flex-col justify-between gap-5">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-xl overflow-hidden border border-zinc-700/80 bg-zinc-900 shrink-0">
+                  <img src="assets/aistudio/Adobe_Premiere_Pro_CC_icon_91604bf3.jpeg" alt="Adobe Premiere Pro logo" class="w-full h-full object-cover" />
+                </div>
+                <div class="min-w-0">
+                  <h3 class="text-base font-bold text-zinc-50 truncate">Adobe Premiere Pro</h3>
+                  <p class="text-xs text-zinc-400 mt-0.5 truncate">Professional Post-Production</p>
+                </div>
+              </div>
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                Multi-track timeline assembly, color grading, audio leveling, and clean narrative edits for longer-form content.
+              </p>
+            </div>
+
+            <div class="bg-[#111114] border border-zinc-800 rounded-2xl p-6 flex flex-col justify-between gap-5">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-xl overflow-hidden border border-zinc-700/80 bg-zinc-900 shrink-0">
+                  <img src="assets/aistudio/Adobe_Photoshop_CC_icon_ff292fea.jpeg" alt="Adobe Photoshop logo" class="w-full h-full object-cover" />
+                </div>
+                <div class="min-w-0">
+                  <h3 class="text-base font-bold text-zinc-50 truncate">Adobe Photoshop</h3>
+                  <p class="text-xs text-zinc-400 mt-0.5 truncate">Graphic Design &amp; Thumbnails</p>
+                </div>
+              </div>
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                High-contrast thumbnails, Facebook cover banners, service flyers, photo retouching, and visual brand assets.
+              </p>
+            </div>
+
+            <div class="bg-[#111114] border border-zinc-800 rounded-2xl p-6 flex flex-col justify-between gap-5">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-xl overflow-hidden border border-zinc-700/80 bg-zinc-900 shrink-0">
+                  <img src="assets/aistudio/Google-Flow-logo-840w-472h.jpg_cf221edd.webp" alt="Flow AI logo" class="w-full h-full object-cover" />
+                </div>
+                <div class="min-w-0">
+                  <h3 class="text-base font-bold text-zinc-50 truncate">Flow AI</h3>
+                  <p class="text-xs text-zinc-400 mt-0.5 truncate">AI Filmmaking &amp; Scene Generation</p>
+                </div>
+              </div>
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                Generating consistent visual scenes, cinematic storyboards, and short-form drama sequences for creator channels.
+              </p>
+            </div>
+
+            <div class="bg-[#111114] border border-zinc-800 rounded-2xl p-6 flex flex-col justify-between gap-5">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-xl overflow-hidden border border-zinc-700/80 bg-zinc-900 shrink-0">
+                  <img src="assets/aistudio/vecteezy_claude-ai-logo-rounded-hd_67941712_f546a14a.png" alt="Claude logo" class="w-full h-full object-cover" />
+                </div>
+                <div class="min-w-0">
+                  <h3 class="text-base font-bold text-zinc-50 truncate">Claude</h3>
+                  <p class="text-xs text-zinc-400 mt-0.5 truncate">Writing, SOPs &amp; VA Productivity</p>
+                </div>
+              </div>
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                Drafting SOPs, structuring client emails, scripting story arcs, summarizing briefs, and organizing admin workflows.
+              </p>
+            </div>
+
+            <div class="bg-[#111114] border border-zinc-800 rounded-2xl p-6 flex flex-col justify-between gap-5">
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 rounded-xl overflow-hidden border border-zinc-700/80 bg-zinc-900 shrink-0">
+                  <img src="assets/aistudio/higgsfield_ce7f790a.jpeg" alt="Higgsfield logo" class="w-full h-full object-cover" />
+                </div>
+                <div class="min-w-0">
+                  <h3 class="text-base font-bold text-zinc-50 truncate">Higgsfield</h3>
+                  <p class="text-xs text-zinc-400 mt-0.5 truncate">AI Motion &amp; Camera Direction</p>
+                </div>
+              </div>
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                Dynamic AI camera movements, character consistency, and high-engagement visual hooks for social reels.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Showcase & Verified Proof -->
+      <section id="showcase" class="border-t border-zinc-800 bg-[#0C0C0F] py-16 lg:py-20">
+        <div class="max-w-[1200px] mx-auto px-6">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+            <div>
+              <p class="text-xs font-medium text-blue-400">04. Work Proof &amp; Reels</p>
+              <h2 class="text-3xl font-bold tracking-tight text-zinc-50 mt-2">
+                Selected Pages, Reels &amp; Repair Documentation
+              </h2>
+            </div>
+
+            <div role="tablist" aria-label="Filter portfolio proof" class="inline-flex flex-wrap items-center gap-1 p-1 bg-[#111114] border border-zinc-800 rounded-xl self-start">
+              <button type="button" data-filter="all" class="filter-tab px-3.5 py-2 text-xs font-medium rounded-lg bg-zinc-800 text-white whitespace-nowrap shrink-0">All Proof</button>
+              <button type="button" data-filter="content" class="filter-tab px-3.5 py-2 text-xs font-medium rounded-lg text-zinc-400 hover:text-zinc-100 whitespace-nowrap shrink-0">Content &amp; Reels</button>
+              <button type="button" data-filter="pages" class="filter-tab px-3.5 py-2 text-xs font-medium rounded-lg text-zinc-400 hover:text-zinc-100 whitespace-nowrap shrink-0">Pages Managed</button>
+              <button type="button" data-filter="repair" class="filter-tab px-3.5 py-2 text-xs font-medium rounded-lg text-zinc-400 hover:text-zinc-100 whitespace-nowrap shrink-0">Tech &amp; Repair</button>
+            </div>
+          </div>
+
+          <div id="showcase-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </div>
+      </section>
+
+      <!-- 6. Contact -->
+      <section id="contact" class="border-t border-zinc-800 bg-[#070709] py-16 lg:py-20">
+        <div class="max-w-[1200px] mx-auto px-6">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-5 space-y-6">
+              <div>
+                <p class="text-xs font-medium text-blue-400">05. Get in Touch</p>
+                <h2 class="text-3xl font-bold tracking-tight text-zinc-50 mt-2" style="text-wrap: balance;">
+                  Ready to support your daily operations and content pipeline.
+                </h2>
+                <p class="text-sm sm:text-base text-zinc-300 mt-3 leading-relaxed">
+                  Available for full-time or part-time Virtual Assistant roles, AI short-form video editing, social media management, and remote technical support.
+                </p>
+              </div>
+
+              <div class="bg-[#111114] border border-zinc-800 rounded-2xl divide-y divide-zinc-800">
+                <div class="p-4 flex items-center justify-between gap-4">
+                  <div class="min-w-0">
+                    <span class="block text-xs text-zinc-400">Email</span>
+                    <a href="mailto:delaramarene224@gmail.com" class="text-sm font-medium text-zinc-100 hover:text-blue-400 truncate block">
+                      delaramarene224@gmail.com
+                    </a>
+                  </div>
+                  <button type="button" data-copy="delaramarene224@gmail.com" class="copy-btn px-3 py-1.5 text-xs font-medium border border-zinc-700 bg-zinc-900 rounded-lg hover:bg-zinc-800 text-zinc-200 shrink-0">
+                    Copy
+                  </button>
+                </div>
+
+                <div class="p-4 flex items-center justify-between gap-4">
+                  <div>
+                    <span class="block text-xs text-zinc-400">Phone / Mobile</span>
+                    <a href="tel:09940257890" class="text-sm font-medium font-mono tabular-nums text-zinc-100 hover:text-blue-400">
+                      09940257890
+                    </a>
+                  </div>
+                  <button type="button" data-copy="09940257890" class="copy-btn px-3 py-1.5 text-xs font-medium border border-zinc-700 bg-zinc-900 rounded-lg hover:bg-zinc-800 text-zinc-200 shrink-0">
+                    Copy
+                  </button>
+                </div>
+
+                <div class="p-4">
+                  <span class="block text-xs text-zinc-400">Address</span>
+                  <p class="text-sm text-zinc-200 leading-relaxed mt-0.5">
+                    Blk 30 Lot 4 Katuparan, Norzagaray, Bulacan, Philippines 3013
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-[#111114] border border-zinc-800 rounded-2xl p-6 sm:p-8">
+              <h3 class="text-lg font-bold text-zinc-50">Send a Message</h3>
+              <p class="text-xs text-zinc-400 mt-1">
+                Fill in your details to launch a pre-filled email draft or copy your inquiry.
+              </p>
+
+              <form id="inquiry-form" class="mt-6 space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <label class="block">
+                    <span class="block text-xs font-medium text-zinc-300 mb-1.5">Your Name</span>
+                    <input id="inq-name" type="text" required placeholder="Jane Doe" class="w-full px-3.5 py-2.5 text-sm text-zinc-100 placeholder:text-zinc-500 bg-zinc-900 border border-zinc-800 rounded-lg focus:outline-none focus:border-blue-500 focus:bg-zinc-950" />
+                  </label>
+                  <label class="block">
+                    <span class="block text-xs font-medium text-zinc-300 mb-1.5">Your Email</span>
+                    <input id="inq-email" type="email" required placeholder="client@company.com" class="w-full px-3.5 py-2.5 text-sm text-zinc-100 placeholder:text-zinc-500 bg-zinc-900 border border-zinc-800 rounded-lg focus:outline-none focus:border-blue-500 focus:bg-zinc-950" />
+                  </label>
+                </div>
+
+                <div>
+                  <span class="block text-xs font-medium text-zinc-300 mb-1.5">Primary Focus</span>
+                  <div class="flex flex-wrap gap-2">
+                    <button type="button" class="role-btn px-3.5 py-2 text-xs font-medium rounded-lg border bg-zinc-100 text-zinc-950 border-zinc-100" data-role="Virtual Assistant">Virtual Assistant</button>
+                    <button type="button" class="role-btn px-3.5 py-2 text-xs font-medium rounded-lg border bg-zinc-900 text-zinc-300 border-zinc-800 hover:bg-zinc-800" data-role="AI Video & Reels Editing">AI Video &amp; Reels Editing</button>
+                    <button type="button" class="role-btn px-3.5 py-2 text-xs font-medium rounded-lg border bg-zinc-900 text-zinc-300 border-zinc-800 hover:bg-zinc-800" data-role="Page Management">Page Management</button>
+                    <button type="button" class="role-btn px-3.5 py-2 text-xs font-medium rounded-lg border bg-zinc-900 text-zinc-300 border-zinc-800 hover:bg-zinc-800" data-role="Tech Support">Tech Support</button>
+                  </div>
+                </div>
+
+                <label class="block">
+                  <span class="block text-xs font-medium text-zinc-300 mb-1.5">Project or Role Details</span>
+                  <textarea id="inq-msg" rows="4" required placeholder="Share your schedule, tasks, or editing requirements..." class="w-full px-3.5 py-2.5 text-sm text-zinc-100 placeholder:text-zinc-500 bg-zinc-900 border border-zinc-800 rounded-lg focus:outline-none focus:border-blue-500 focus:bg-zinc-950 resize-y"></textarea>
+                </label>
+
+                <p id="inq-feedback" class="text-xs font-medium hidden"></p>
+
+                <div class="flex flex-wrap items-center gap-3 pt-1">
+                  <button type="submit" class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-blue-600 rounded-lg hover:bg-blue-500 transition-colors min-h-[42px]">
+                    Open Email Draft
+                  </button>
+                  <button type="button" id="copy-inq-btn" class="inline-flex items-center gap-2 px-4 py-2.5 text-sm font-medium text-zinc-200 bg-zinc-900 border border-zinc-700 rounded-lg hover:bg-zinc-800 transition-colors min-h-[42px]">
+                    Copy Message
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-800 bg-[#0C0C0F] py-8">
+      <div class="max-w-[1200px] mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-400">
+        <p>© 2026 Rene Jr V Dela Rama · Norzagaray, Bulacan, PH</p>
+        <div class="flex items-center gap-5">
+          <a href="#about" class="hover:text-zinc-100 transition-colors">About</a>
+          <a href="#experience" class="hover:text-zinc-100 transition-colors">Experience</a>
+          <a href="#showcase" class="hover:text-zinc-100 transition-colors">Showcase</a>
+          <a href="#top" class="hover:text-zinc-100 transition-colors">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Profile Photo Modal -->
+    <div id="photo-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
+      <div class="w-full max-w-lg bg-[#111114] border border-zinc-800 rounded-2xl overflow-hidden shadow-2xl">
+        <div class="flex items-center justify-between px-6 py-4 border-b border-zinc-800">
+          <div>
+            <h2 class="text-lg font-semibold text-zinc-50">Update Profile Picture</h2>
+            <p class="text-xs text-zinc-400 mt-0.5">Upload a photo and adjust framing. Saved in your browser.</p>
+          </div>
+          <button type="button" id="close-photo-modal" aria-label="Close modal" class="w-9 h-9 inline-flex items-center justify-center rounded-lg text-zinc-400 hover:text-white hover:bg-zinc-800">✕</button>
+        </div>
+        <div class="p-6 space-y-6">
+          <div class="flex flex-col sm:flex-row items-center gap-6">
+            <div class="relative w-40 h-40 rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 shrink-0">
+              <img id="modal-photo-preview" alt="Profile preview" class="w-full h-full object-cover select-none hidden" />
+              <div id="modal-photo-empty" class="w-full h-full flex items-center justify-center text-xs text-zinc-500">No photo</div>
+            </div>
+            <div class="flex-1 w-full space-y-4">
+              <input id="photo-file-input" type="file" accept="image/*" class="hidden" />
+              <div class="flex flex-wrap gap-2">
+                <button type="button" id="choose-photo-btn" class="px-4 py-2 text-xs font-semibold bg-zinc-100 text-zinc-950 rounded-lg hover:bg-white">Choose Photo</button>
+                <button type="button" id="use-fb-photo-btn" class="px-3 py-2 text-xs font-medium border border-zinc-700 bg-zinc-900 text-zinc-200 rounded-lg hover:bg-zinc-800 hidden">Use FB Profile Photo</button>
+              </div>
+              <div class="space-y-2.5 pt-1">
+                <label class="block text-xs text-zinc-300">
+                  <span class="flex justify-between mb-1"><span>Zoom</span><span id="zoom-val" class="font-mono">1.00x</span></span>
+                  <input id="zoom-range" type="range" min="1" max="2.4" step="0.05" value="1" class="w-full accent-blue-500" />
+                </label>
+                <div class="grid grid-cols-2 gap-3">
+                  <label class="block text-xs text-zinc-300">
+                    <span class="block mb-1">Horizontal</span>
+                    <input id="x-range" type="range" min="-50" max="50" step="1" value="0" class="w-full accent-blue-500" />
+                  </label>
+                  <label class="block text-xs text-zinc-300">
+                    <span class="block mb-1">Vertical</span>
+                    <input id="y-range" type="range" min="-50" max="50" step="1" value="0" class="w-full accent-blue-500" />
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between px-6 py-4 bg-[#0B0B0E] border-t border-zinc-800">
+          <button type="button" id="reset-photo-btn" class="text-xs font-medium text-zinc-400 hover:text-zinc-100 hidden">Reset Default</button>
+          <span id="photo-hint" class="text-xs text-zinc-400">JPG, PNG, or WEBP up to 12 MB</span>
+          <div class="flex items-center gap-2">
+            <button type="button" id="cancel-photo-btn" class="px-4 py-2 text-xs font-medium text-zinc-300 hover:text-white rounded-lg hover:bg-zinc-800">Cancel</button>
+            <button type="button" id="save-photo-btn" class="px-4 py-2 text-xs font-semibold text-white bg-blue-600 rounded-lg hover:bg-blue-500">Save to Profile</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-zinc-950/90 backdrop-blur-sm p-4 sm:p-8" role="dialog" aria-modal="true">
+      <div class="relative w-full max-w-5xl bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden shadow-2xl">
+        <div class="flex items-center justify-between gap-4 px-6 py-4 border-b border-zinc-800">
+          <div class="min-w-0">
+            <p id="lb-meta" class="text-xs text-zinc-400"></p>
+            <h2 id="lb-title" class="text-lg font-semibold text-white truncate mt-0.5"></h2>
+          </div>
+          <button type="button" id="lb-close" aria-label="Close viewer" class="w-10 h-10 inline-flex items-center justify-center rounded-lg bg-zinc-800 text-zinc-200 hover:bg-zinc-700">✕</button>
+        </div>
+        <div class="relative bg-zinc-950 flex items-center justify-center max-h-[65vh] overflow-hidden">
+          <img id="lb-img" alt="" class="max-h-[65vh] w-auto max-w-full object-contain" />
+          <button type="button" id="lb-prev" aria-label="Previous" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-lg bg-zinc-900/90 border border-zinc-700 text-white hover:bg-zinc-800">‹</button>
+          <button type="button" id="lb-next" aria-label="Next" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-lg bg-zinc-900/90 border border-zinc-700 text-white hover:bg-zinc-800">›</button>
+        </div>
+        <div class="px-6 py-4 bg-zinc-900 border-t border-zinc-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <p id="lb-details" class="text-sm text-zinc-300 leading-relaxed max-w-3xl"></p>
+          <span id="lb-count" class="text-xs font-mono tabular-nums text-zinc-400 shrink-0"></span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Mobile menu
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileNav.classList.contains('hidden');
+        mobileNav.classList.toggle('hidden', !isHidden);
+        mobileNav.classList.toggle('flex', isHidden);
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((el) => {
+        el.addEventListener('click', () => {
+          mobileNav.classList.add('hidden');
+          mobileNav.classList.remove('flex');
+        });
+      });
+
+      // Showcase Data & Filtering
+      const SHOWCASE_ITEMS = [
+        {
+          id: 'drama-ngani-page',
+          title: 'Drama ngani — Facebook Creator Page',
+          category: 'pages',
+          categoryLabel: 'Pages Managed',
+          metric: '6.5K Followers',
+          year: 'Active Creator Channel',
+          image: 'assets/aistudio/page_ce4398b7.PNG',
+          caption: 'Original short-form TV show & serialized drama page managed end-to-end.',
+          details: 'Built and managed the Drama ngani creator page via Meta Creator Dashboard—handling page branding, planner scheduling, insights monitoring, and audience growth to 6.5K followers.',
+        },
+        {
+          id: 'reels-drama-series',
+          title: 'AI Drama & Miniature Craft Reels',
+          category: 'content',
+          categoryLabel: 'Content & Reels',
+          metric: 'Up to 2.6K Views / Reel',
+          year: 'Reels Portfolio · Part 1',
+          image: 'assets/aistudio/reels_1_16096a3e.PNG',
+          caption: 'Serialized AI storytelling, Part 1 & Part 2 cliffhanger cuts, and craft builds.',
+          details: 'Produced using Flow AI, Higgsfield, CapCut, and Premiere Pro. Focused on expressive character framing, clear Part 1 / Part 2 retention hooks, and consistent vertical pacing.',
+        },
+        {
+          id: 'reels-pov-action',
+          title: 'POV Action & Cinematic AI Reels',
+          category: 'content',
+          categoryLabel: 'Content & Reels',
+          metric: 'Up to 3K Views / Reel',
+          year: 'Reels Portfolio · Part 2',
+          image: 'assets/aistudio/reels_2_bf931228.PNG',
+          caption: 'High-retention POV mountain trail, aviation, and architectural timelapse reels.',
+          details: 'Short-form vertical reels engineered for instant visual hooks within the first 2 seconds, paired with clean text overlays and sound-synced transitions.',
+        },
+        {
+          id: 'mizrach-page',
+          title: 'Mizrach Computer & Cellphone Repair Page',
+          category: 'pages',
+          categoryLabel: 'Pages Managed',
+          metric: '884 Followers',
+          year: 'Business Page & Branding',
+          image: 'assets/aistudio/page_2_repair_f2022d89.PNG',
+          caption: 'Custom Photoshop cover design, service menu, and Meta Business Suite management.',
+          details: 'Managed business page presence, designed service flyers and cover art in Adobe Photoshop, and handled customer inquiries for reformatting, hardware repair, security, and data recovery.',
+        },
+        {
+          id: 'repair-proof-1',
+          title: 'Laptop & Smartphone Diagnostics Proof',
+          category: 'repair',
+          categoryLabel: 'Tech & Repair',
+          metric: 'Windows 11 · MTK · iOS',
+          year: 'Service Documentation',
+          image: 'assets/aistudio/proof_of_repair_unit_46fbf3e2.PNG',
+          caption: 'Documented laptop LCD/chassis work, Windows 11 installs, and mobile servicing.',
+          details: 'Hands-on technical proof covering HP laptop panel & casing repairs, Windows 11 OS deployments, MediaTek preloader diagnostics, and Android/iOS password & system recovery.',
+        },
+        {
+          id: 'repair-proof-2',
+          title: 'iPhone Hardware & Software Recovery Proof',
+          category: 'repair',
+          categoryLabel: 'Tech & Repair',
+          metric: 'Board · Display · OS',
+          year: 'Service Documentation',
+          image: 'assets/aistudio/proof_of_repair_unit2_85134d25.PNG',
+          caption: 'iPhone back glass, wireless coil, display replacement, and system restoration.',
+          details: 'Detailed proof-of-work gallery showing internal iPhone disassembly, display calibration, back-glass servicing, and verified software activation/recovery completions.',
+        },
+      ];
+
+      let activeFilter = 'all';
+      let currentLightboxIdx = -1;
+      const showcaseGrid = document.getElementById('showcase-grid');
+
+      function renderShowcase() {
+        const items = activeFilter === 'all' ? SHOWCASE_ITEMS : SHOWCASE_ITEMS.filter((i) => i.category === activeFilter);
+        showcaseGrid.innerHTML = '';
+        items.forEach((item, idx) => {
+          const isWide = activeFilter === 'all' && idx === 0;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `group text-left bg-[#111114] border border-zinc-800 rounded-2xl overflow-hidden hover:border-zinc-600 transition-colors flex flex-col ${isWide ? 'md:col-span-2' : ''}`;
+          btn.innerHTML = `
+            <div class="relative w-full bg-black overflow-hidden ${isWide ? 'aspect-[16/9]' : 'aspect-[4/3]'}">
+              <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-200" />
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between gap-3">
+              <div>
+                <div class="flex items-center gap-2 text-xs text-zinc-400">
+                  <span>${item.categoryLabel}</span>
+                  <span>·</span>
+                  <span class="font-mono tabular-nums text-zinc-200">${item.metric}</span>
+                </div>
+                <h3 class="text-base font-bold text-zinc-50 mt-1.5 group-hover:text-blue-400 transition-colors">${item.title}</h3>
+                <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">${item.caption}</p>
+              </div>
+              <span class="text-xs font-medium text-zinc-400 group-hover:text-zinc-100">Open full view →</span>
+            </div>
+          `;
+          btn.addEventListener('click', () => openLightbox(SHOWCASE_ITEMS.findIndex((x) => x.id === item.id)));
+          showcaseGrid.appendChild(btn);
+        });
+      }
+
+      document.querySelectorAll('.filter-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          activeFilter = tab.dataset.filter;
+          document.querySelectorAll('.filter-tab').forEach((t) => {
+            t.className = 'filter-tab px-3.5 py-2 text-xs font-medium rounded-lg text-zinc-400 hover:text-zinc-100 whitespace-nowrap shrink-0';
+          });
+          tab.className = 'filter-tab px-3.5 py-2 text-xs font-medium rounded-lg bg-zinc-800 text-white whitespace-nowrap shrink-0';
+          renderShowcase();
+        });
+      });
+      renderShowcase();
+
+      // Lightbox
+      const lbModal = document.getElementById('lightbox-modal');
+      function openLightbox(idx) {
+        currentLightboxIdx = idx;
+        const item = SHOWCASE_ITEMS[idx];
+        document.getElementById('lb-meta').textContent = `${item.categoryLabel} · ${item.metric} · ${item.year}`;
+        document.getElementById('lb-title').textContent = item.title;
+        document.getElementById('lb-img').src = item.image;
+        document.getElementById('lb-img').alt = item.title;
+        document.getElementById('lb-details').textContent = item.details;
+        document.getElementById('lb-count').textContent = `${idx + 1} / ${SHOWCASE_ITEMS.length}`;
+        lbModal.classList.remove('hidden');
+        lbModal.classList.add('flex');
+      }
+      function closeLightbox() {
+        lbModal.classList.add('hidden');
+        lbModal.classList.remove('flex');
+        currentLightboxIdx = -1;
+      }
+      document.getElementById('lb-close').addEventListener('click', closeLightbox);
+      document.getElementById('lb-prev').addEventListener('click', () => openLightbox((currentLightboxIdx - 1 + SHOWCASE_ITEMS.length) % SHOWCASE_ITEMS.length));
+      document.getElementById('lb-next').addEventListener('click', () => openLightbox((currentLightboxIdx + 1) % SHOWCASE_ITEMS.length));
+      lbModal.addEventListener('click', (e) => { if (e.target === lbModal) closeLightbox(); });
+      window.addEventListener('keydown', (e) => {
+        if (currentLightboxIdx === -1) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') openLightbox((currentLightboxIdx + 1) % SHOWCASE_ITEMS.length);
+        if (e.key === 'ArrowLeft') openLightbox((currentLightboxIdx - 1 + SHOWCASE_ITEMS.length) % SHOWCASE_ITEMS.length);
+      });
+
+      // Profile Photo Uploader & Cropper
+      const STORAGE_KEY = 'rene_va_profile_photo_v1';
+      let savedPhoto = localStorage.getItem(STORAGE_KEY);
+      let fbCropped = null;
+      let draftSrc = null;
+
+      const heroImg = document.getElementById('hero-profile-img');
+      const heroPlaceholder = document.getElementById('hero-profile-placeholder');
+      const photoBtnLabel = document.getElementById('photo-btn-label');
+
+      function refreshHeroPhoto() {
+        const src = savedPhoto || fbCropped;
+        if (src) {
+          heroImg.src = src;
+          heroImg.classList.remove('hidden');
+          heroPlaceholder.classList.add('hidden');
+        } else {
+          heroImg.classList.add('hidden');
+          heroPlaceholder.classList.remove('hidden');
+        }
+        photoBtnLabel.textContent = savedPhoto ? 'Change Photo' : 'Add / Edit Photo';
+      }
+
+      const fbImg = new Image();
+      fbImg.onload = () => {
+        try {
+          const c = document.createElement('canvas');
+          c.width = 320; c.height = 320;
+          const ctx = c.getContext('2d');
+          ctx.drawImage(fbImg, fbImg.width * 0.188, fbImg.height * 0.662, fbImg.width * 0.092, fbImg.width * 0.092, 0, 0, 320, 320);
+          fbCropped = c.toDataURL('image/jpeg', 0.92);
+          document.getElementById('use-fb-photo-btn').classList.remove('hidden');
+          refreshHeroPhoto();
+        } catch {}
+      };
+      fbImg.src = 'assets/aistudio/facebook_profile_cad425a7.PNG';
+      refreshHeroPhoto();
+
+      const photoModal = document.getElementById('photo-modal');
+      const previewImg = document.getElementById('modal-photo-preview');
+      const previewEmpty = document.getElementById('modal-photo-empty');
+      const zoomRange = document.getElementById('zoom-range');
+      const xRange = document.getElementById('x-range');
+      const yRange = document.getElementById('y-range');
+
+      function updatePreviewTransform() {
+        const z = Number(zoomRange.value);
+        const x = Number(xRange.value);
+        const y = Number(yRange.value);
+        document.getElementById('zoom-val').textContent = z.toFixed(2) + 'x';
+        previewImg.style.transform = `translate(${x * 0.45}%, ${y * 0.45}%) scale(${z})`;
+      }
+
+      function openPhotoModal() {
+        draftSrc = savedPhoto || fbCropped;
+        zoomRange.value = 1; xRange.value = 0; yRange.value = 0;
+        if (draftSrc) {
+          previewImg.src = draftSrc;
+          previewImg.classList.remove('hidden');
+          previewEmpty.classList.add('hidden');
+        } else {
+          previewImg.classList.add('hidden');
+          previewEmpty.classList.remove('hidden');
+        }
+        document.getElementById('reset-photo-btn').classList.toggle('hidden', !savedPhoto);
+        document.getElementById('photo-hint').classList.toggle('hidden', Boolean(savedPhoto));
+        updatePreviewTransform();
+        photoModal.classList.remove('hidden');
+        photoModal.classList.add('flex');
+      }
+
+      function closePhotoModal() {
+        photoModal.classList.add('hidden');
+        photoModal.classList.remove('flex');
+      }
+
+      document.querySelectorAll('[data-open-photo-modal]').forEach((b) => b.addEventListener('click', openPhotoModal));
+      document.getElementById('close-photo-modal').addEventListener('click', closePhotoModal);
+      document.getElementById('cancel-photo-btn').addEventListener('click', closePhotoModal);
+      photoModal.addEventListener('click', (e) => { if (e.target === photoModal) closePhotoModal(); });
+
+      const fileInput = document.getElementById('photo-file-input');
+      document.getElementById('choose-photo-btn').addEventListener('click', () => fileInput.click());
+      fileInput.addEventListener('change', (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          draftSrc = reader.result;
+          previewImg.src = draftSrc;
+          previewImg.classList.remove('hidden');
+          previewEmpty.classList.add('hidden');
+          zoomRange.value = 1; xRange.value = 0; yRange.value = 0;
+          updatePreviewTransform();
+        };
+        reader.readAsDataURL(file);
+      });
+
+      document.getElementById('use-fb-photo-btn').addEventListener('click', () => {
+        if (!fbCropped) return;
+        draftSrc = fbCropped;
+        previewImg.src = draftSrc;
+        previewImg.classList.remove('hidden');
+        previewEmpty.classList.add('hidden');
+        zoomRange.value = 1; xRange.value = 0; yRange.value = 0;
+        updatePreviewTransform();
+      });
+
+      [zoomRange, xRange, yRange].forEach((r) => r.addEventListener('input', updatePreviewTransform));
+
+      document.getElementById('save-photo-btn').addEventListener('click', () => {
+        if (!draftSrc) return;
+        const img = new Image();
+        img.onload = () => {
+          const size = 480;
+          const c = document.createElement('canvas');
+          c.width = size; c.height = size;
+          const ctx = c.getContext('2d');
+          ctx.fillStyle = '#18181b';
+          ctx.fillRect(0, 0, size, size);
+          const scale = Math.max(size / img.width, size / img.height) * Number(zoomRange.value);
+          const w = img.width * scale;
+          const h = img.height * scale;
+          const dx = (size - w) / 2 + (Number(xRange.value) / 100) * size * 0.45;
+          const dy = (size - h) / 2 + (Number(yRange.value) / 100) * size * 0.45;
+          ctx.drawImage(img, dx, dy, w, h);
+          savedPhoto = c.toDataURL('image/jpeg', 0.88);
+          localStorage.setItem(STORAGE_KEY, savedPhoto);
+          refreshHeroPhoto();
+          closePhotoModal();
+        };
+        img.src = draftSrc;
+      });
+
+      document.getElementById('reset-photo-btn').addEventListener('click', () => {
+        savedPhoto = null;
+        localStorage.removeItem(STORAGE_KEY);
+        refreshHeroPhoto();
+        closePhotoModal();
+      });
+
+      // Copy Buttons & Contact Form
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          await navigator.clipboard.writeText(btn.dataset.copy);
+          const orig = btn.textContent;
+          btn.textContent = 'Copied';
+          setTimeout(() => (btn.textContent = orig), 2000);
+        });
+      });
+
+      let selectedRole = 'Virtual Assistant';
+      document.querySelectorAll('.role-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedRole = btn.dataset.role;
+          document.querySelectorAll('.role-btn').forEach((b) => {
+            b.className = 'role-btn px-3.5 py-2 text-xs font-medium rounded-lg border bg-zinc-900 text-zinc-300 border-zinc-800 hover:bg-zinc-800';
+          });
+          btn.className = 'role-btn px-3.5 py-2 text-xs font-medium rounded-lg border bg-zinc-100 text-zinc-950 border-zinc-100';
+        });
+      });
+
+      const inqFeedback = document.getElementById('inq-feedback');
+      document.getElementById('inquiry-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('inq-name').value.trim();
+        const email = document.getElementById('inq-email').value.trim();
+        const msg = document.getElementById('inq-msg').value.trim();
+        const subject = encodeURIComponent(`Portfolio Inquiry (${selectedRole}) — ${name}`);
+        const body = encodeURIComponent(`Hi Rene,\n\nName: ${name}\nEmail: ${email}\nRole / Need: ${selectedRole}\n\nMessage:\n${msg}\n`);
+        window.location.href = `mailto:delaramarene224@gmail.com?subject=${subject}&body=${body}`;
+        inqFeedback.textContent = 'Email draft opened in your mail client.';
+        inqFeedback.className = 'text-xs font-medium text-emerald-400';
+      });
+
+      document.getElementById('copy-inq-btn').addEventListener('click', async () => {
+        const name = document.getElementById('inq-name').value.trim();
+        const email = document.getElementById('inq-email').value.trim();
+        const msg = document.getElementById('inq-msg').value.trim();
+        if (!name || !email || !msg) {
+          inqFeedback.textContent = 'Please complete your name, email, and message first.';
+          inqFeedback.className = 'text-xs font-medium text-red-400';
+          return;
+        }
+        await navigator.clipboard.writeText(`To: delaramarene224@gmail.com\nFrom: ${name} (${email})\nNeed: ${selectedRole}\n\n${msg}`);
+        inqFeedback.textContent = 'Inquiry copied to clipboard.';
+        inqFeedback.className = 'text-xs font-medium text-emerald-400';
+      });
+    </script>
+  </body>
+</html>
